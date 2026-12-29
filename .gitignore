@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.keras
+.h5
+.DS_Store
+.streamlit/secrets.toml
+outputs/*
+!outputs/.gitkeep
